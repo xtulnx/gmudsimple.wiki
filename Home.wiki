@@ -1,35 +1,54 @@
-== Welcome ==
-
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
-
-=== Wiki features ===
-
-This wiki uses the [[http://www.wikicreole.org/|Creole]] syntax, and is fully compatible with the 1.0 specification.
-
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
-
-Go ahead and try:
+== Declaration ==
 
 {{{
-$ git clone https://bitbucket.org/xtulnx/gmudsimple.git/wiki
+不曾忘记，老师们忧郁的眼神……
+遥想当年，床头那堆积的电池……
+回味经典，文曲星的英雄坛说……
 }}}
 
-Wiki pages are normal files, with the .wiki extension. You can edit them locally, as well as creating new ones.
 
-=== Syntax highlighting ===
+**说明：纯复古版本，人物形象未做任何改变。**
 
-You can also highlight snippets of text, we use the excellent [[http://www.pygments.org/|Pygments]] library.
+== HELP ==
+* 菜单：
+** Exit Game: 彻底退出游戏（普通情况用Back回到桌面时只要有插了电源或没有待机，游戏就一直在跑）；
+** Hide SoftKey: 隐藏虚拟键，横屏下游戏界面可以铺满屏幕
+** Lock Screen：锁定横竖屏旋转
+** About：关于（此界面）
+*操作：
+** 触屏模式下点击虚拟按键用于控制：LL和RR表示自动左右行走；
+** 实体键映射为——(q=Quit, e=Enter, a=LL, w=Up, s=Down, d=RR, F=Fly, LEFT=Left, RIGHT=Right)；
 
-Here's an example of some Python code:
+== 致谢 ==
+* 感谢 新军兄。
+* 感谢 文曲星 为我们创造的经典，其官网： http://www.ggv.com.cn
+* 感谢 绝爱仙剑ㄝ宝宝(QQ156692474) 提供的PC版源码，大家可以到 http://156692474.ys168.com/ 找到。
+* 感谢 **SephirothCloud、Razor电魂、wuyinqiu730、KiraDean** 等兄弟细心测试。
 
-{{{
-#!python
+联系：
 
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-}}}
+QQ: 能想的呆子(371800833)
 
-You can check out the source of this page to see how that's done, and make sure to bookmark [[http://pygments.org/docs/lexers/|the vast library of Pygment lexers]], we accept the 'short name' or the 'mimetype' of anything in there.
+Email: [[http://mail.163.com/share/mail2me.htm#email=120116117108110120064049050054046099111109|{{http://mimg.127.net/xm/all/share/120111/img/mailme_1_big.png|给我写信}}]]
 
-Have fun!
+== History ==
+
+[[History|历史]]
+
+[[Tieba|贴吧记录]]
+
+----
+
+== Show ==
+
+图片秀：
+
+{{01.jpg|打坐图}}
+
+----
+
+== Release ==
+
+最新版本下载：
+
+
