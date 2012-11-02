@@ -55,4 +55,6 @@ Email: [[http://mail.163.com/share/mail2me.htm#email=120116117108110120064049050
 
 最新版本下载：
 
+[[release/gmudsimple-release-v0.2.20121102.apk| v0.2.20121102 ]]：
+* 很久没有更新了，最近翻了下代码，将一些以前的修改发布出来，随后我尽量做一些大的更新。
 
