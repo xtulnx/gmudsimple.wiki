@@ -51,6 +51,14 @@ Email: [[http://mail.163.com/share/mail2me.htm#email=120116117108110120064049050
 
 ----
 
+== Modify ==
+
+使用 NCTools 修改游戏：
+
+<<toc /doc 2>>
+
+----
+
 == Release ==
 
 最新版本下载：
