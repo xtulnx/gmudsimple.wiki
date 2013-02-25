@@ -48,6 +48,7 @@ Email: [[http://mail.163.com/share/mail2me.htm#email=120116117108110120064049050
 图片秀：
 
 {{01.jpg|打坐图}}
+{{Screenshot_2013-02-25-15-51-57.jpg|新界面 2013-02-25}}
 
 ----
 
@@ -62,6 +63,14 @@ Email: [[http://mail.163.com/share/mail2me.htm#email=120116117108110120064049050
 == Release ==
 
 最新版本下载：
+
+[[release/gmudsimple-release-v0.3.20130225.apk| v0.3.20130225 ]]：
+* 增强操作
+** 增加左右持续走的功能；
+** 美化界面；
+** 提供界面设计功能；
+* 修改部分BUG
+
 
 [[release/gmudsimple-release-v0.2.20121102.apk| v0.2.20121102 ]]：
 * 很久没有更新了，最近翻了下代码，将一些以前的修改发布出来，随后我尽量做一些大的更新。
