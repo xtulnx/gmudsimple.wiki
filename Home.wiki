@@ -64,7 +64,7 @@ Email: [[http://mail.163.com/share/mail2me.htm#email=120116117108110120064049050
 
 最新版本下载：
 
-[[release/gmudsimple-release-v0.3.20130225.apk| v0.3.20130225 ]]：
+[[release/gmudsimple-release-v0.3.1.20130225.apk| v0.3.1.20130225 ]]：
 * 增强操作
 ** 增加左右持续走的功能；
 ** 美化界面；
