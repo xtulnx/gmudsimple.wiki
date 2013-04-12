@@ -56,11 +56,13 @@ convert_1() {
 
 
 convert $1 \
-		-resize 640x640 \
-		-alpha set -virtual-pixel transparent -channel A -blur 0x10 -level 50%,80% +channel \
-		\( +clone -background "rgb(220,105,5)" -shadow 80x2+8+8 \) +swap -background none -layers merge +repage \
+		-resize 640x640\> \
+		-alpha set -virtual-pixel transparent -channel A -blur 0x10 -level 80%,90% +channel \
+		 \( +clone -alpha extract -virtual-pixel black -spread 5 -blur 0x1 -threshold 60% -spread 4 -blur 0x.6 \) -alpha off -compose copy_opacity -composite \
+		\( +clone -background "rgb(49,85,55)" -shadow 80x2+4+4 \) -background none -alpha set -virtual-pixel transparent -geometry +2+2 -compose dst_over -composite -flatten \
 		\
 		-font ${FONT} -pointsize 20 \
+		-size 100x \
 		-fill "rgb(80,164,22)" -strokewidth 0.0 -stroke none -draw 'text 10,320 "'"$2"'"' \
 		-fill "rgb(180,14,22)" -draw 'text 8,319 "'"$2"'"' \
 		\
