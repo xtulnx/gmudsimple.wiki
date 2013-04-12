@@ -47,7 +47,7 @@ Email: [[http://mail.163.com/share/mail2me.htm#email=120116117108110120064049050
 
 图片秀：
 
-[[img/01.png|{{img/thumb_01.jpg|打坐图}}]]
+[[img/01.png|{{img/thumb_01.png|打坐图}}]]
 [[img/Screenshot_2013-02-25-15-51-57.png|{{img/thumb_Screenshot_2013-02-25-15-51-57.png|新界面 2013-02-25}}]]
 
 ----
